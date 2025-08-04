@@ -1,0 +1,63 @@
+html, body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.instructions {
+  font-size: 1.1em;
+  margin-bottom: 1em;
+  color: #444;
+  max-width: 400px;
+  text-align: center;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.02);
+}
+
+#result-display {
+  min-height: 20px;
+}
+
+button {
+  margin: 10px;
+  font-size: 40px;
+  background-color: transparent;
+  border: 1px solid rgba(0,0,0,.1);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+button:hover {
+  border: 1px solid rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+
+#resetButton {
+  margin-top: 15px;
+  margin-bottom: 22px;
+  font-size: 19px;
+  font-weight: bold;
+  border-radius: 20px;
+  border: 1.5px solid #b2b2b2;
+  color: #222;
+  width: 180px;
+  height: 50px;
+  letter-spacing: 1px;
+}
+
+#resetButton:hover {
+  color: #260079;
+  border: 2px solid #260079;
+}
